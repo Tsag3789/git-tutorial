@@ -1,3 +1,1 @@
-﻿# My Git
-Count to 100 
-this is changed one
+﻿# My Git Branch A
